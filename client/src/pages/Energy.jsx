@@ -42,6 +42,7 @@ const containerStyles = css`
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin-top: 30px;
 `;
 
 const optionStyles = css`

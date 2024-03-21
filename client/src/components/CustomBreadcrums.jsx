@@ -2,6 +2,7 @@ import React from "react";
 import { Breadcrumbs, Link } from "@mui/material";
 import { useNavigate } from "react-router-dom";
 import { css } from "@emotion/react";
+import NavigateNextIcon from '@mui/icons-material/NavigateNext';
 
 const topSheet = css`
   display: flex;
@@ -28,7 +29,7 @@ const CustomBreadcrumbs = ({ currentPage }) => {
 
   return (
     <div role="presentation" css={topSheet}>
-      <Breadcrumbs aria-label="breadcrumb">
+      <Breadcrumbs separator={<NavigateNextIcon fontSize="small" />} aria-label="breadcrumb">
         <Link
           underline="hover"
           fontWeight={currentPage === "searchTracks" ? textWeight : ""}

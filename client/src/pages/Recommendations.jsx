@@ -26,7 +26,8 @@ const containerStyles = css`
   display: flex;
   flex-direction: column;
   padding: 50px; /* Apply padding directly */
-  height: 93vh;
+  height: 94vh;
+  padding-bottom: 60px;
   margin-top: 20px;
 
   .title {
@@ -92,6 +93,7 @@ const trackSearchResultsStyles = css`
   overflow-y: auto; /* Apply overflow-y directly */
   flex-direction: column;
   padding: 10px;
+  padding-bottom: 30px;
 `;
 
 const selectSong = css`

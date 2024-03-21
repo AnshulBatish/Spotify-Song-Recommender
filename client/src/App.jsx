@@ -28,7 +28,7 @@ function App() {
       dispatch(setCode(code));
       navigate("/intermediate");
     } else {
-      navigate("/login");
+      navigate("/instructions");
     }
   }, [dispatch, navigate]);
 

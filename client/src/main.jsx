@@ -16,9 +16,11 @@ import GenresCopy from './pages/GenresCopy.jsx'
 import Recommendations from './pages/Recommendations.jsx'
 import Danceability from './pages/Danceability.jsx'
 import Energy from './pages/Energy.jsx'
+import Instructions from './pages/Instructions.jsx'
 
 const router = createBrowserRouter([
   { path: "/", element: <App /> },
+  { path: "/instructions", element: <Instructions /> },
   { path: "/login", element: <LoginButton /> },
   { path: "/intermediate", element: <Intermediate /> },
   { path: "/searchTracks", element: <Dashboard /> },
